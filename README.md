@@ -7,11 +7,11 @@ Me gusta construir herramientas que uso de verdad: un agente de IA propio, una w
 
 ## 🛠️ Con qué trabajo
 
-**Lenguajes:** Java · Kotlin · C# · Python · TypeScript · JavaScript · SQL · PowerShell
-**Backend y datos:** Java 21 (MVC + DAO, JDBC), Maven, MariaDB/MySQL, SQL Server, PostgreSQL/Supabase
-**Móvil y web:** Android (Kotlin, Espresso), Next.js, Tailwind CSS
-**IA:** Gemini/Antigravity, Ollama (modelos locales), MCP
-**Herramientas:** Git/GitHub, IntelliJ IDEA, Android Studio, Eclipse, VS Code
+- **Lenguajes:** Java · Kotlin · C# · Python · TypeScript · JavaScript · SQL · PowerShell
+- **Backend y datos:** Java 21 (MVC + DAO, JDBC), Maven, MariaDB/MySQL, SQL Server, PostgreSQL/Supabase
+- **Móvil y web:** Android (Kotlin, Espresso), Next.js, Tailwind CSS
+- **IA:** Gemini/Antigravity, Ollama (modelos locales), MCP
+- **Herramientas:** Git/GitHub, IntelliJ IDEA, Android Studio, Eclipse, VS Code
 
 ## ⭐ Proyectos destacados
 
